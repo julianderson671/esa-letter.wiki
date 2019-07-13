@@ -11,7 +11,7 @@ Here’s why it’s important to keep your dog’s teeth and gums in good condit
 
 You probably already know the significance of a healthy diet and regular exercise for your [emotional support animal](https://www.realesaletter.com/). But paying attention to your dog’s dental hygiene is essential too.
 
-If you want your dog to live a long and complete life, which you obviously do – take good care of their teeth. Take your ESA regularly to a physician along with an [ESA letter](https://www.realesaletter.com/Do-you-qualify-for-an-ESA-Letter).
+If you want your dog to live a long and complete life, which you obviously do – take good care of their teeth. Take your ESA regularly to a physician along with an [emotional support animal letter](https://www.realesaletter.com/sample-esa-letter).
 
 Your dog can get the following diseases due to poor oral health care:
  
