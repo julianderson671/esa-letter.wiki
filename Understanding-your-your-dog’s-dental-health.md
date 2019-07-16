@@ -19,7 +19,6 @@ A [sample ESA letter](https://www.realesaletter.com/sample-esa-letter) is shown 
 ![sample ESA letter](https://www.realesaletter.com/images/letter2.jpg)
 
 
-
 Your dog can get the following diseases due to poor oral health care:
  
 
